@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drop-down Menu</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="hero">
+       <nav>
+          <img src="image_1.png" class="logo">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Training</a></li>
+            <li><a href="#">projects</a></li>
+            <li><a href="#">contacts</a></li>
+
+        </ul>
+        <img src="user_01.png" class="user-pic" onclick="toggleMenu()">
+        <div class="sub-menu-wrap"  id="subMenu">
+            <div class="sub-menu">
+                <div class="java-info">
+                <img src="user_01.png">
+                <h2>Shyam Niklaus</h2>
+            </div>
+            <hr>
+            <a href="#" class="sub-menu-link">
+                <img src="courses.png">
+                <p>courses details</p>
+                <span>></span>
+            </a>
+            <a href="#" class="sub-menu-link">
+                <img src="settings.png">
+                <p>Settings</p>
+                <span>></span>
+            </a>
+            <a href="#" class="sub-menu-link">
+                <img src="security.png">
+                <p>Security</p>
+                <span>></span>
+            </a>
+            <a href="#" class="sub-menu-link">
+                <img src="support.png">
+                <p>support</p>
+                <span>></span>
+            </a>
+        </div>
+    </div>
+ </nav>
+    </div>
+    <script src ="script2.js"></script>
+</body>
+</html>
